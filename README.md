@@ -3,7 +3,7 @@
 A small 16-bit operating system for x86 real mode, written from scratch in NASM
 assembly. It boots from a 1.44 MB floppy image, loads its own kernel off disk,
 and drops you into an interactive shell. Built for CPTR 380 (Operating Systems)
-at Walla Walla University.
+at Walla Walla University by Jeffrey Piner and Gavin Isimbi.
 
 ## What it does
 
@@ -54,6 +54,6 @@ bytes) so it boots as a standard floppy image.
 
 ## Notes
 
-This was a course project for CPTR 380. The build and run scripts are set up for
-macOS (DOSBox-X under `/Applications`); adjust the paths in `run.sh` for other
-systems.
+This was a two-person course project for CPTR 380, co-developed by Jeffrey Piner
+and Gavin Isimbi. The build and run scripts are set up for macOS (DOSBox-X under
+`/Applications`); adjust the paths in `run.sh` for other systems.
