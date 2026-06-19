@@ -1,0 +1,12 @@
+list of commands for shell:
+- help	- show list of commands and short description - help
+- add	- add two numbers together - add 89 24
+- sub	- subtract two numbers - sub 109 56
+- mul	- multiply two numbers - mul 87 22
+- exp	- do an exponent operation on a number - exp 7 3
+- maloc	- dynamically allocate memory with a specified size and name - maloc mymem 100
+- daloc	- remove dynamically allocated memory chunk with specified name - daloc mymem
+- sdmtbl	- display table with memory names, sizes, and base address in mem - sdmtbl
+- exit	- shut down the computer - exit
+- clear	- clear the screen - clear
+- echo - echo the text specified onto the terminal - echo "hello world"

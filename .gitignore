@@ -1,0 +1,7 @@
+# Build artifacts
+*.bin
+*.img
+*.o
+
+# macOS
+.DS_Store
