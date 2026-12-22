@@ -1,4 +1,4 @@
-list of commands for shell:
+list of commands for shell (maloc, daloc and sdmtbl only print their name in this version):
 - help	- show list of commands and short description - help
 - add	- add two numbers together - add 89 24
 - sub	- subtract two numbers - sub 109 56

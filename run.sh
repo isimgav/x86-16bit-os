@@ -1,16 +1,21 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -euo pipefail
 
-# Define the path to the DOSBox-X executable inside the App bundle
-# This is the standard installation path for macOS
-DOSBOX_PATH="/Applications/dosbox-x.app/Contents/MacOS/dosbox-x"
+# Boots os.img in DOSBox-X. Run ./build.sh first.
+# If DOSBox-X is somewhere else: DOSBOX=/path/to/dosbox-x ./run.sh
+DOSBOX="${DOSBOX:-/Applications/dosbox-x.app/Contents/MacOS/dosbox-x}"
 
-# Run DOSBox-X with your config file
-# The '-noconsole' equivalent isn't always needed on Mac,
-# but we keep the config flag.
-"$DOSBOX_PATH" -conf dosbox-x.conf
+cd "$(dirname "$0")"
 
-echo ""
-echo "DOSBox-X has been closed."
+if [[ ! -f os.img ]]; then
+  echo "os.img not found. Run ./build.sh first."
+  exit 1
+fi
 
-# 'pause' equivalent in Unix/Mac
-read -p "Press [Enter] key to continue..."
+if [[ ! -x "$DOSBOX" ]]; then
+  echo "DOSBox-X not found at $DOSBOX"
+  echo "Try: DOSBOX=/path/to/dosbox-x ./run.sh"
+  exit 1
+fi
+
+"$DOSBOX" -fastlaunch -c "boot os.img"
